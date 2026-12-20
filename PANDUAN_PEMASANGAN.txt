@@ -1,0 +1,69 @@
+============================================================================
+MOD LOKALISASI BAHASA INDONESIA
+YAKUZA KIWAMI 3 & DARK TIES (v1.0.0)
+Milky Brain Localization
+============================================================================
+
+1. CAKUPAN MOD
+--------------
+- Bahasa Dialog & Narasi : Bahasa Indonesia kontekstual (39.612 string berubah
+  dari 44.094 sel teraudit lintas 66 tabel ARMP v2; target Steam BuildID 22369130).
+- Cakupan Isi            :
+  * Cutscene & dialog bersuara cerita utama Yakuza Kiwami 3 & Dark Ties
+  * Dialog in-engine Morning Glory, Ladies/LDS, Substories & side content
+  * Pilihan dialog, ambient/popup warga, misi, bounty, Aloha Links, profil & mail
+  * Manual, tutorial, loading tips, deskripsi item, senjata, & skill
+  * Minigame (Mahjong, Poker, Shogi, Baccarat, Hanafuda, Oicho-kabu, Billiard,
+    Sewing, Bug Catching, Fishing, Batting Center) & kuis PR Morning Glory
+- Kebijakan Bahasa       :
+  * Antarmuka utama (UI/HUD), menu Pause/Option, tombol kontrol, nama item,
+    nama senjata, nama skill, nama karakter, nama lokasi, lirik karaoke romaji,
+    judul chapter, dan materi soal pelajaran Bahasa Inggris tetap English original.
+  * Istilah khas Yakuza dan honorifik Jepang (-san, -chan, -kun, -sama, Aniki,
+    Oyabun, Kyodai, Tojo Clan, Ryudo Family, Morning Glory, Patriarch, Chairman)
+    dipertahankan agar nuansa cerita tetap utuh.
+- Kompatibilitas         : Direct db.bis.en.par replacement (tanpa SRMM/Parless,
+  tanpa mod loader pihak ketiga, aman pada Windows & Linux/Steam Deck Proton).
+
+2. CARA PASANG OTOMATIS (DISARANKAN)
+------------------------------------
+A. Windows:
+   1. Ekstrak seluruh isi arsip .zip ini ke folder sementara.
+   2. Pastikan game tidak sedang berjalan.
+   3. Klik dua kali (double-click) berkas INSTALL.bat, lalu pilih [1].
+   4. Berkas asli otomatis dicadangkan ke db.bis.en.par.orig.bak.
+
+B. Linux / Steam Deck:
+   1. Ekstrak seluruh isi arsip .zip ini.
+   2. Buka terminal di folder hasil ekstrak, lalu jalankan:
+        chmod +x INSTALL.sh && ./INSTALL.sh
+   3. Pilih [1] untuk memasang mod (otomatis backup berkas asli).
+
+C. Lewat Aplikasi Desktop KY-Mod Catalog:
+   Instal & uninstall 1-klik langsung dari aplikasi KY-Mod Catalog tanpa
+   perlu ekstraksi manual.
+
+3. CARA PASANG MANUAL (DROP-IN)
+-------------------------------
+1. Buka folder instalasi game, contoh:
+   Windows : C:\Program Files (x86)\Steam\steamapps\common\YakuzaKiwami3\
+   Linux   : ~/.local/share/Steam/steamapps/common/YakuzaKiwami3/
+2. Masuk ke subfolder:
+     runtime/media/data/
+3. Cadangkan berkas asli `db.bis.en.par` (mis. salin menjadi `db.bis.en.par.orig.bak`).
+4. Salin folder `TIMPA_KE_FOLDER_GAME/runtime/` dari arsip ini ke folder utama
+   game (`YakuzaKiwami3/`), lalu pilih Timpa/Replace saat diminta.
+5. Jalankan game dengan pengaturan bahasa teks tetap pada English.
+
+4. CARA UNINSTALL / ROLLBACK
+----------------------------
+- Jalankan ulang INSTALL.bat (Windows) atau ./INSTALL.sh (Linux) lalu pilih [2],
+  ATAU hapus `db.bis.en.par` mod lalu ubah nama `db.bis.en.par.orig.bak` kembali
+  menjadi `db.bis.en.par`,
+  ATAU gunakan fitur "Verify integrity of game files" di Steam.
+
+5. TAUTAN & DUKUNGAN
+--------------------
+- Repositori & Rilis : https://github.com/Milkyponi/YakuzaKiwami3IndoLocalization
+- Dukung Proyek      : https://trakteer.id/milkyponi
+============================================================================

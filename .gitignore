@@ -1,0 +1,6 @@
+*.par
+*.bak
+*.zip
+TIMPA_KE_FOLDER_GAME/
+__pycache__/
+.DS_Store
