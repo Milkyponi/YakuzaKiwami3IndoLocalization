@@ -5,7 +5,7 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 SRC_PAR="$SCRIPT_DIR/TIMPA_KE_FOLDER_GAME/runtime/media/data/db.bis.en.par"
 
 echo "============================================================================"
-echo "  Mod Lokalisasi Bahasa Indonesia - Yakuza Kiwami 3 & Dark Ties (v1.0.0)"
+echo "  Mod Lokalisasi Bahasa Indonesia - Yakuza Kiwami 3 & Dark Ties (v1.0.1)"
 echo "  Milky Brain Localization"
 echo "============================================================================"
 echo
@@ -80,7 +80,7 @@ case "$CHOICE" in
     cp "$SRC_PAR" "$TARGET_PAR"
     chmod 644 "$TARGET_PAR"
     echo
-    echo "[SELESAI] Mod Bahasa Indonesia v1.0.0 berhasil terpasang."
+    echo "[SELESAI] Mod Bahasa Indonesia v1.0.1 berhasil terpasang."
     echo "Pastikan pengaturan bahasa teks game tetap pada English."
     ;;
   2)

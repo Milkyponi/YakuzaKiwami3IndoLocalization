@@ -2,7 +2,7 @@
 
 # Yakuza Kiwami 3 & Dark Ties — Mod Lokalisasi Bahasa Indonesia
 
-[![Version](https://img.shields.io/badge/version-v1.0.0-crimson?style=for-the-badge)](https://github.com/Milkyponi/YakuzaKiwami3IndoLocalization/releases/latest)
+[![Version](https://img.shields.io/badge/version-v1.0.1-crimson?style=for-the-badge)](https://github.com/Milkyponi/YakuzaKiwami3IndoLocalization/releases/latest)
 [![Coverage](https://img.shields.io/badge/dialogue_coverage-100%25_(39.612_strings)-2ea44f?style=for-the-badge)](#cakupan-lokalisasi)
 [![UI Policy](https://img.shields.io/badge/UI_%2F_HUD-English_Original-1f6feb?style=for-the-badge)](#kebijakan-bahasa)
 [![Platform](https://img.shields.io/badge/PC-Windows_%7C_Linux_(Proton)-555555?style=for-the-badge)](#cara-pemasangan)
@@ -38,7 +38,7 @@ Seluruh **6 batch** (`44.094` sel teraudit → **`39.612` string aktif berubah**
 
 ## Unduh
 
-Unduh paket rilis terbaru (`Yakuza_Kiwami_3_Indonesian_Translation_v1.0.0.zip`) melalui halaman **[GitHub Releases](https://github.com/Milkyponi/YakuzaKiwami3IndoLocalization/releases/latest)**, atau pasang 1-klik langsung lewat aplikasi desktop **KY-Mod Catalog**.
+Unduh paket rilis terbaru (`Yakuza_Kiwami_3_Indonesian_Translation_v1.0.1.zip`) melalui halaman **[GitHub Releases](https://github.com/Milkyponi/YakuzaKiwami3IndoLocalization/releases/latest)**, atau pasang 1-klik langsung lewat aplikasi desktop **KY-Mod Catalog**.
 
 ---
 
@@ -70,10 +70,14 @@ Unduh paket rilis terbaru (`Yakuza_Kiwami_3_Indonesian_Translation_v1.0.0.zip`) 
 
 ---
 
-## Verifikasi Berkas (`v1.0.0`)
+## Verifikasi Berkas (`v1.0.1`)
 
 - **Target Vanilla**: `runtime/media/data/db.bis.en.par` (Steam BuildID `22369130`, SHA-256 `b6005cc680ed786815d9182adcdf0b1dff93bd171759f70fe2fdf37e6f4e1981`)
-- **Mod Build `v1.0.0`**: `runtime/media/data/db.bis.en.par` (`13.060.096` bytes, SHA-256 `82fb567a5c5f0b80ec91fb04c1d1af4f14a6fdbc1f76669cd843530ec0bdcdc1`)
+- **Mod Build `v1.0.1`**: `runtime/media/data/db.bis.en.par` (`13.062.144` bytes, SHA-256 `6c6725777c2e9cd9a2c97cd9e10506fd8a6beea91579aa61f221c8772d1017bc`)
+
+### Riwayat Pembaruan
+- **`v1.0.1`**: Perbaikan pemenggalan baris (*2D frame-bounds reflow*) pada `1.437` sel lintas `12` tabel non-auto-wrap (`auth.bin`, 31 subtable cinema `sound_auth.bin`, `pause_profile.bin`, `pause_mail.bin`, `complete_flavor_text.bin`, `talk_popup`, dsb.) agar subtitle cutscene dan panel teks tidak menembus tepi frame layar.
+- **`v1.0.0`**: Rilis penuh 100% seluruh 6 batch (`39.612` string aktif berubah lintas `66` tabel ARMP v2, English UI original, global QA sweep).
 
 ---
 

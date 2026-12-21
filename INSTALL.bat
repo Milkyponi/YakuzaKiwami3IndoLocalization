@@ -1,9 +1,9 @@
 @echo off
 setlocal EnableDelayedExpansion
-title Installer Mod Bahasa Indonesia - Yakuza Kiwami 3 ^& Dark Ties v1.0.0
+title Installer Mod Bahasa Indonesia - Yakuza Kiwami 3 ^& Dark Ties v1.0.1
 
 echo ============================================================================
-echo   Mod Lokalisasi Bahasa Indonesia - Yakuza Kiwami 3 ^& Dark Ties (v1.0.0)
+echo   Mod Lokalisasi Bahasa Indonesia - Yakuza Kiwami 3 ^& Dark Ties (v1.0.1)
 echo   Milky Brain Localization
 echo ============================================================================
 echo.
@@ -94,7 +94,7 @@ if errorlevel 1 (
 )
 
 echo.
-echo [SELESAI] Mod Bahasa Indonesia v1.0.0 berhasil terpasang!
+echo [SELESAI] Mod Bahasa Indonesia v1.0.1 berhasil terpasang!
 echo Pastikan pengaturan bahasa teks game tetap pada English.
 pause
 exit /b 0
